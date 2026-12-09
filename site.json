@@ -1,0 +1,21 @@
+{
+ "brand": "#0A7575",
+ "domain": "tokiawase.tsuzukit.com",
+ "email": "ryo.tsuzukihashi@tsuzukit.com",
+ "name_ja": "時合わせ（Tokiawase）",
+ "name_en": "Tokiawase",
+ "tagline_ja": "世界の時差を見て、会議の時間を決める",
+ "tagline_en": "See the time difference and pick a meeting time that works for everyone",
+ "lead_ja": "都市を1本の時間軸に並べ、誰が働いていて、起きていて、寝ているかを見ながら、全員に合う時間を探します。決めた時間は各都市の現地時刻つきで送れます。広告なし・買い切り・通信なし。",
+ "lead_en": "Put every city on one timeline, see who is working, awake or asleep, and find the hour that works for all of them. Send the result with each city's local time. No ads, one-time purchase, works offline.",
+ "features_ja": ["都市ごとに「勤務中・起きている・就寝中」を色とアイコンで表示し、15分きざみのスライダーで会議の時間を動かせる", "全員が働ける時間（なければ全員が起きている時間）を候補として出す。会議の長さは15分〜2時間", "会議の前後1週間にサマータイムの切り替えがある都市を警告し、都市どうしの差の変化を表示", "各都市の現地時刻・日付・UTC との差を並べた文面を、コピー・共有・カレンダー追加", "データは端末の中だけ。アカウント・広告・解析なし"],
+ "features_en": ["Shows working, awake and asleep for each city with colors and icons, and lets you slide the meeting time in 15-minute steps", "Suggests the times when everyone is working (or at least awake) for a meeting of 15 minutes to 2 hours", "Warns about daylight-saving changes within a week of the meeting and shows how the gap between cities changes", "Copy, share or add to your calendar a message with each city's local time, date and UTC offset", "Everything stays on your device. No account, ads or analytics"],
+ "how_title_ja": "はじめかた",
+ "how_ja": "「＋」でボードを作ると、いまいる都市が入ります。「都市を追加」でほかの都市を足し、スライダーで時間を動かしてください。右上の共有ボタンから、文面のコピーとカレンダー追加ができます。",
+ "how_title_en": "Getting started",
+ "how_en": "Tap + to create a board; your own city is added first. Use Add a city for the others and slide the time. The share button at the top right copies the message or adds the meeting to your calendar.",
+ "support_ja": "都市の勤務時間や起床・就寝の時刻は、都市の行をタップして変えられます（時間軸は基準の都市の1日です。基準を変えるには行を長押しして「基準の都市にする」）。夏時間の日は1日が23時間・25時間になるため、時間軸の長さもその分変わります。ボードを消すと、そのボードのデータは端末から消えます。",
+ "support_en": "Tap a city row to change its work hours and wake and bed times (the timeline shows the base city's day; press and hold a row and choose Use as base city to change it). On days when daylight saving starts or ends the day has 23 or 25 hours, and the timeline length follows. Deleting a board removes its data from the device.",
+ "privacy_ja": "Tokiawase は、作ったボード（都市・時間帯・会議の時間・題名）を端末の中だけに保存し、開発者や第三者に送りません。「カレンダーに追加」は、システムの予定の画面を開くだけで、カレンダーの中身は読みません。アカウント登録、解析、広告はありません。",
+ "privacy_en": "Tokiawase stores your boards (cities, hours, meeting time and title) only on your device and does not send them to the developer or any third party. Add to Calendar opens the system event screen and does not read your calendar. No sign-up, analytics or ads."
+}

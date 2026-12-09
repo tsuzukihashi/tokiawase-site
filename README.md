@@ -1,2 +1,0 @@
-# tokiawase-site
-Tokiawase site
